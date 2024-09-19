@@ -8,5 +8,5 @@
 v1.0.0
 
 * Basic functionality
-* Calculation and recording of single transactions and merging multiple purchases into single sales for JingDong Finance App
+* Calculation and recording of single transactions and merging multiple purchases into single sales for JD Finance
 * Auxiliary functions required for the above functionalities
