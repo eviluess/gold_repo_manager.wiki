@@ -5,6 +5,10 @@
 
 [Donate](https://github.com/eviluess/eviluess.github.io/wiki/donate)
 
+[Watch the introduction video at Bilibili](https://www.bilibili.com/video/BV1JLt2e4EYh/)
+
+[Watch the introduction video at YouTube](https://youtu.be/9bFAH-QCui8)
+
 v1.0.0
 
 * Basic functionality
