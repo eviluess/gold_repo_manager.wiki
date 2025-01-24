@@ -7,9 +7,9 @@
 
 [Watch the introduction video at Red Note](http://xhslink.com/a/mn4AZwT8a8s4)
 
-[Watch the introduction video at Bilibili](https://www.bilibili.com/video/BV1JLt2e4EYh/)
-
 [Watch the introduction video at YouTube](https://youtu.be/9bFAH-QCui8)
+
+[Watch the introduction video at Bilibili](https://www.bilibili.com/video/BV1JLt2e4EYh/)
 
 v1.0.0
 
